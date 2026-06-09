@@ -1,0 +1,5 @@
+var countryCode='US'; var isMultipleDataset=false; var multipleDatasetType='RD';var clientName="Jennifer Swift"; var clientOrganization="Herasight Inc"; var numberOfSample="1"; var dateReported="2026.05"; var orderNumber="AN00029051"; var appName="Whole Genome Resequencing"; var mgcomment=""; var extra_info={"data":["Paired-end","151","TruSeq DNA PCR-Free kit","TruSeq DNA PCR-Free Sample Preparation Guide, Part # 15036187 Rev. D","Illumina platform"],"header":["Type of Read","Read Length","Library Kit","Library Protocol","Type of Sequencer"]}; var dataDeliveryType=[{"index":0,"key":"CLOUD","desc":"The data has been uploaded to the cloud  server."}]; 
+var checkHDDPage=false; 
+var checkFTPPage=false; 
+var linkActivation=false; 
+var total_read_bases_bar_chart={"data":[124084611192.00],"labels":["2610603-C1"]}; var total_reads_bar_chart={"data":[821752392.00],"labels":["2610603-C1"]}; var gcat_bar_chart={"at":[57.38],"gc":[42.62],"labels":["2610603-C1"]}; var quality_score_bar_chart={"datasets":[{"data":[98.55],"label":"Q20"},{"data":[94.04],"label":"Q30"}],"labels":["2610603-C1"]}; 
